@@ -6,29 +6,29 @@
 제출 자료/
 ├── README.md
 ├── ML_assignment_LEEHEEGOO/
-│   ├── Part1_고객데이터_품질개선_실습.ipynb
-│   ├── Part2_구매고객_특성분석_및_시각화_실습.ipynb
-│   ├── Part3_구매가능고객_예측_실습.ipynb
+│   ├── 1206_ML_CustomerPurchases_Part01_DataQuality_Assign.ipynb
+│   ├── 1206_ML_CustomerPurchases_Part02_ExploratoryAnalysis_Assign.ipynb
+│   ├── 1206_ML_CustomerPurchases_Part03_PurchasePrediction_Assign.ipynb
 │   └── data/
 │       ├── 전자상거래_고객구매_데이터.csv
 │       ├── 전자상거래_고객구매_원본데이터.csv
 │       ├── 전자상거래_고객구매_전처리완료.csv
 │       └── 전자상거래_고객구매_컬럼정의서.docx
 └── Statistics_assignment_LEEHEEGOO/
-    ├── Part1_고객구매데이터_기술통계및이상치분석_실습.ipynb
-    ├── Part2_방문횟수를이용한_구매금액회귀예측_실습.ipynb
+    ├── 1206_Stats_CustomerPurchases_Part01_DescriptiveStatistics_Assign.ipynb
+    ├── 1206_Stats_CustomerPurchases_Part02_SpendRegression_Assign.ipynb
     └── data/
         ├── online_shopping_customer_data.csv
         └── 온라인 쇼핑몰 고객 구매 데이터 컬럼정의서.docx
 ```
 
 - **기초 통계**
-  - [Part 1. 고객 구매 데이터 기술통계 및 이상치 분석](./Statistics_assignment_LEEHEEGOO/Part1_%EA%B3%A0%EA%B0%9D%EA%B5%AC%EB%A7%A4%EB%8D%B0%EC%9D%B4%ED%84%B0_%EA%B8%B0%EC%88%A0%ED%86%B5%EA%B3%84%EB%B0%8F%EC%9D%B4%EC%83%81%EC%B9%98%EB%B6%84%EC%84%9D_%EC%8B%A4%EC%8A%B5.ipynb)
-  - [Part 2. 방문횟수를 이용한 구매금액 회귀예측](./Statistics_assignment_LEEHEEGOO/Part2_%EB%B0%A9%EB%AC%B8%ED%9A%9F%EC%88%98%EB%A5%BC%EC%9D%B4%EC%9A%A9%ED%95%9C_%EA%B5%AC%EB%A7%A4%EA%B8%88%EC%95%A1%ED%9A%8C%EA%B7%80%EC%98%88%EC%B8%A1_%EC%8B%A4%EC%8A%B5.ipynb)
+  - [Part 1. 고객 구매 데이터 기술통계 및 이상치 분석](./Statistics_assignment_LEEHEEGOO/1206_Stats_CustomerPurchases_Part01_DescriptiveStatistics_Assign.ipynb)
+  - [Part 2. 방문횟수를 이용한 구매금액 회귀예측](./Statistics_assignment_LEEHEEGOO/1206_Stats_CustomerPurchases_Part02_SpendRegression_Assign.ipynb)
 - **전처리 & 머신러닝 (ML)**
-  - [Part 1. 고객 데이터 품질 개선](./ML_assignment_LEEHEEGOO/Part1_%EA%B3%A0%EA%B0%9D%EB%8D%B0%EC%9D%B4%ED%84%B0_%ED%92%88%EC%A7%88%EA%B0%9C%EC%84%A0_%EC%8B%A4%EC%8A%B5.ipynb)
-  - [Part 2. 구매 고객 특성 분석 및 시각화](./ML_assignment_LEEHEEGOO/Part2_%EA%B5%AC%EB%A7%A4%EA%B3%A0%EA%B0%9D_%ED%8A%B9%EC%84%B1%EB%B6%84%EC%84%9D_%EB%B0%8F_%EC%8B%9C%EA%B0%81%ED%99%94_%EC%8B%A4%EC%8A%B5.ipynb)
-  - [Part 3. 구매 가능 고객 예측](./ML_assignment_LEEHEEGOO/Part3_%EA%B5%AC%EB%A7%A4%EA%B0%80%EB%8A%A5%EA%B3%A0%EA%B0%9D_%EC%98%88%EC%B8%A1_%EC%8B%A4%EC%8A%B5.ipynb)
+  - [Part 1. 고객 데이터 품질 개선](./ML_assignment_LEEHEEGOO/1206_ML_CustomerPurchases_Part01_DataQuality_Assign.ipynb)
+  - [Part 2. 구매 고객 특성 분석 및 시각화](./ML_assignment_LEEHEEGOO/1206_ML_CustomerPurchases_Part02_ExploratoryAnalysis_Assign.ipynb)
+  - [Part 3. 구매 가능 고객 예측](./ML_assignment_LEEHEEGOO/1206_ML_CustomerPurchases_Part03_PurchasePrediction_Assign.ipynb)
 
 ---
 

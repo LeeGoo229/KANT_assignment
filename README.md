@@ -32,8 +32,8 @@ KANT_assignment/
 
 | # | 폴더 | 주제 | 주요 제출물 | 안내 문서 |
 | :---: | :--- | :--- | :--- | :---: |
-| **1** | [`Assign1_Python_Basic`](./Assign1_Python_Basic) | Python 기초 | [Python_Basic_assignment_LEEHEEGOO_261116.ipynb](./Assign1_Python_Basic/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/Python_Basic_assignment_LEEHEEGOO_261116.ipynb) | — |
-| **2** | [`Assign2_DataPreprocessing_Visualization`](./Assign2_DataPreprocessing_Visualization) | 데이터 전처리 · 시각화 | [Python_Visualization_assignment_LEEHEEGOO_261125.ipynb](./Assign2_DataPreprocessing_Visualization/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/Python_Visualization_assignment_LEEHEEGOO_261125.ipynb) | — |
+| **1** | [`Assign1_Python_Basic`](./Assign1_Python_Basic) | Python 기초 | [1116_Python_Basics_Exercises_Assign.ipynb](./Assign1_Python_Basic/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/1116_Python_Basics_Exercises_Assign.ipynb) | [README](./Assign1_Python_Basic/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/README.md) |
+| **2** | [`Assign2_DataPreprocessing_Visualization`](./Assign2_DataPreprocessing_Visualization) | 데이터 전처리 · 시각화 | [1125_Data_PreprocessingVisualization_HotelBooking_Assign.ipynb](./Assign2_DataPreprocessing_Visualization/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/1125_Data_PreprocessingVisualization_HotelBooking_Assign.ipynb) | [README](./Assign2_DataPreprocessing_Visualization/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/README.md) |
 | **3** | [`Assign3_ML_Basic_Statistics`](./Assign3_ML_Basic_Statistics) | 기초통계 & 머신러닝 | `Statistics_assignment_LEEHEEGOO/` (Part 1~2) · `ML_assignment_LEEHEEGOO/` (Part 1~3) | [README](./Assign3_ML_Basic_Statistics/%EC%A0%9C%EC%B6%9C%20%EC%9E%90%EB%A3%8C/README.md) |
 | **4** | [`Assign4_SQL_Database_QueryOptimization`](./Assign4_SQL_Database_QueryOptimization) | SQL & 데이터베이스 (PostgreSQL) | `SQL_Database_QueryOptimization_assignment_LEEHEEGOO/` (`Part00~06` `_Assign.sql`, 배치 파일, `data/`, `ref/`) | [README](./Assign4_SQL_Database_QueryOptimization/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/README.md) |
 
