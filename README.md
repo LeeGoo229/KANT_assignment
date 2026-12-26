@@ -19,11 +19,18 @@ KANT_assignment/
 │   ├── 과제 참고자료/
 │   └── 제출 자료/
 │       └── README.md
-└── Assign4_SQL_Database_QueryOptimization/  # SQL & 데이터베이스 통합 과제 (제약회사 제품판매)
+├── Assign4_SQL_Database_QueryOptimization/  # SQL & 데이터베이스 통합 과제 (제약회사 제품판매)
+│   ├── 과제 참고자료/
+│   └── 제출자료/
+│       ├── README.md
+│       └── SQL_Database_QueryOptimization_assignment_LEEHEEGOO/
+└── Assign5_Inferential_Statistics/          # 추론 통계 & 실험 설계 (주택 가격 · 게임 A/B 테스트)
     ├── 과제 참고자료/
-    └── 제출자료/
-        ├── README.md
-        └── SQL_Database_QueryOptimization_assignment_LEEHEEGOO/
+    ├── 제출자료/
+    │   ├── README.md
+    │   └── Inferential_Statistics_assignment_LEEHEEGOO/
+    └── 심화자료/
+        └── Inferential_Statistics_assignment_LEEHEEGOO_advanced/
 ```
 
 ---
@@ -36,6 +43,7 @@ KANT_assignment/
 | **2** | [`Assign2_DataPreprocessing_Visualization`](./Assign2_DataPreprocessing_Visualization) | 데이터 전처리 · 시각화 | [1125_Data_PreprocessingVisualization_HotelBooking_Assign.ipynb](./Assign2_DataPreprocessing_Visualization/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/1125_Data_PreprocessingVisualization_HotelBooking_Assign.ipynb) | [README](./Assign2_DataPreprocessing_Visualization/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/README.md) |
 | **3** | [`Assign3_ML_Basic_Statistics`](./Assign3_ML_Basic_Statistics) | 기초통계 & 머신러닝 | `Statistics_assignment_LEEHEEGOO/` (Part 1~2) · `ML_assignment_LEEHEEGOO/` (Part 1~3) | [README](./Assign3_ML_Basic_Statistics/%EC%A0%9C%EC%B6%9C%20%EC%9E%90%EB%A3%8C/README.md) |
 | **4** | [`Assign4_SQL_Database_QueryOptimization`](./Assign4_SQL_Database_QueryOptimization) | SQL & 데이터베이스 (PostgreSQL) | `SQL_Database_QueryOptimization_assignment_LEEHEEGOO/` (`Part00~06` `_Assign.sql`, 배치 파일, `data/`, `ref/`) | [README](./Assign4_SQL_Database_QueryOptimization/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/README.md) |
+| **5** | [`Assign5_Inferential_Statistics`](./Assign5_Inferential_Statistics) | 추론 통계 · 실험 설계 | `Inferential_Statistics_assignment_LEEHEEGOO/` (`Part00~04` `_Assign.ipynb`, `의사결정_요약.md`, `data/`, `ref/`) · `심화자료/` (`ExtraA`/`ExtraB` 포함) | [README](./Assign5_Inferential_Statistics/%EC%A0%9C%EC%B6%9C%EC%9E%90%EB%A3%8C/README.md) |
 
 ---
 
